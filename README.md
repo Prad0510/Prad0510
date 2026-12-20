@@ -1,12 +1,16 @@
 # Hi, I'm Pradnya 👋
 
-I'm a Computer Engineering undergraduate, interested in building data‑driven applications, machine learning systems, and modern web/mobile experiences. I enjoy turning ideas into working products and explaining models in a way that real users and businesses can trust.  
+I'm a Computer Engineering undergraduate at VIT Mumbai, passionate about building intelligent applications, AI-powered systems, and scalable backend solutions. I enjoy solving practical problems through machine learning, backend engineering, and thoughtful system design.
 
-- 🎓 B.Tech in Computer Engineering (2023–2027) @ VIT, Mumbai  
-- 📧 Reach me: [dhengalepradnya@gmail.com](mailto:dhengalepradnya@gmail.com)  
-- 🔗 LinkedIn: [linkedin.com/in/pradnya-dhengale-8a795128a/](https://linkedin.com/in/pradnya-dhengale-8a795128a/)  
-- 🔭 I’m currently working on explainability in fintech, focusing on behavioural credit risk models and their stability in real-world settings.  
-- 🌱 I’m currently learning advanced ML models, computer vision with OpenCV, and finance concepts for data-driven decision-making.  
+- 🎓 B.Tech in Computer Engineering (2023–2027) @ VIT, Mumbai
+- 🤖 Interested in AI/ML, Backend Development, and Data Engineering
+- 🔭 Currently exploring LLM-powered applications, AI agents, and explainable machine learning.
+- 🌱 Learning more about scalable backend systems, distributed technologies, and advanced machine learning.
+- 💻 Tech Stack: Java, Python, SQL, Spring Boot, FastAPI, Flask, PostgreSQL, Redis, Kafka, PyTorch, Scikit-learn
+- 📧 Reach me: [dhengalepradnya@gmail.com](mailto:dhengalepradnya@gmail.com)
+- 🔗 LinkedIn: [linkedin.com/in/pradnya-dhengale-8a795128a/](https://linkedin.com/in/pradnya-dhengale-8a795128a/)
+
+I enjoy working on projects that bring together intelligent systems and practical engineering, with a focus on building solutions that are reliable, explainable, and useful.
 
 ---
 
@@ -15,7 +19,6 @@ I'm a Computer Engineering undergraduate, interested in building data‑driven a
 ### Languages & Databases  
 ![Java](https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
